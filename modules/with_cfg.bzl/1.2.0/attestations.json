@@ -1,0 +1,17 @@
+{
+    "mediaType": "application/vnd.build.bazel.registry.attestation+json;version=1.0.0",
+    "attestations": {
+        "source.json": {
+            "url": "https://github.com/fmeum/with_cfg.bzl/releases/download/v1.2.0/source.json.intoto.jsonl",
+            "integrity": "sha256-BUr6iq45I6/s+lHTI/lsp1dstmBq1BBQKyPqa5em7eg="
+        },
+        "MODULE.bazel": {
+            "url": "https://github.com/fmeum/with_cfg.bzl/releases/download/v1.2.0/MODULE.bazel.intoto.jsonl",
+            "integrity": "sha256-JQ8aBBB1b4eE4AnVlMRk410ty4PhCigDyndj7yeuBRo="
+        },
+        "with_cfg.bzl-v1.2.0.tar.gz": {
+            "url": "https://github.com/fmeum/with_cfg.bzl/releases/download/v1.2.0/with_cfg.bzl-v1.2.0.tar.gz.intoto.jsonl",
+            "integrity": "sha256-lQrNzyQ1B/jf94oVHZ/vuPoAWKtmnKTOAvOy8irFIbc="
+        }
+    }
+}

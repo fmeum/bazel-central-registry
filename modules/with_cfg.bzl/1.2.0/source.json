@@ -1,0 +1,9 @@
+{
+    "integrity": "sha256-9NaIwaqipPQYlvIemVYtnK4pEO/h6If92bZUo5qIuG4=",
+    "strip_prefix": "with_cfg.bzl-1.2.0",
+    "url": "https://github.com/fmeum/with_cfg.bzl/releases/download/v1.2.0/with_cfg.bzl-v1.2.0.tar.gz",
+    "patches": {
+        "module_dot_bazel_version.patch": "sha256-0pgESCsVXsOmBOTBUywjodynmHCcRtTTJcGp5RkB+9Q="
+    },
+    "patch_strip": 1
+}
